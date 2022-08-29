@@ -4,12 +4,14 @@ Navigation page:
 
 ## CMD commands
 As commented on [StackOverflow](https://stackoverflow.com/questions/8055371/how-do-i-run-two-commands-in-one-line-in-windows-cmd)
+<p>
 Source: Microsoft, Windows XP Professional Product Documentation, [Command shell overview](https://docs.microsoft.com/en-us/previous-versions/windows/it-pro/windows-xp/bb490954(v=technet.10))
-    Also: [An A-Z Index of Windows CMD commands](https://ss64.com/nt/syntax-conditional.html)
+Also: [An A-Z Index of Windows CMD commands](https://ss64.com/nt/syntax-conditional.html)
 
-    Using multiple commands and conditional processing symbols
+<p>
+Using multiple commands and conditional processing symbols
 
-    You can run multiple commands from a single command line or script using conditional processing symbols. When you run multiple commands with conditional processing symbols, the commands to the right of the conditional processing symbol act based upon the results of the command to the left of the conditional processing symbol.
+You can run multiple commands from a single command line or script using conditional processing symbols. When you run multiple commands with conditional processing symbols, the commands to the right of the conditional processing symbol act based upon the results of the command to the left of the conditional processing symbol.
 
     For example, you might want to run a command only if the previous command fails. Or, you might want to run a command only if the previous command is successful.
 
