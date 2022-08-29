@@ -5,8 +5,11 @@ Navigation page:
 ## CMD commands
 As commented on [StackOverflow](https://stackoverflow.com/questions/8055371/how-do-i-run-two-commands-in-one-line-in-windows-cmd)
 <p>
-Source: Microsoft, Windows XP Professional Product Documentation, [Command shell overview](https://docs.microsoft.com/en-us/previous-versions/windows/it-pro/windows-xp/bb490954(v=technet.10))
-Also: [An A-Z Index of Windows CMD commands](https://ss64.com/nt/syntax-conditional.html)
+Source: Microsoft, Windows XP Professional Product Documentation:
+
+[Command shell overview](https://docs.microsoft.com/en-us/previous-versions/windows/it-pro/windows-xp/bb490954(v=technet.10))
+
+[An A-Z Index of Windows CMD commands](https://ss64.com/nt/syntax-conditional.html)
 
 <p>
 Using multiple commands and conditional processing symbols
