@@ -9,3 +9,5 @@
 * [Lightshot](https://app.prntscr.com/build/setup-lightshot.exe) (Freeware) - A screenshot tool, to use press "Prt Scr" 
 > Removed in favour of GreenShot (FOSS)
 
+* [Firefox](https://www.mozilla.org/en-US/firefox/all/#product-desktop-esr) (Freeware) - customisable browser, not based on chromium
+> I just don't like it
