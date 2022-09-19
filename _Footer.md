@@ -1,3 +1,6 @@
+# Considering
+https://github.com/bleachbit/bleachbit
+
 # Removed
 * [Handbrake](https://handbrake.fr/downloads.php) (FOSS) - video transcoder 
 > most of the time it's a worse version of command line **ffmpeg**
