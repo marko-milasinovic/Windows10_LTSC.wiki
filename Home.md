@@ -1,5 +1,9 @@
 Welcome to the Windows10_LTSC wiki!
 
+To restore the old volume mixer:
+Start > RegEdit > HKLM\SOFTWARE\Microsoft\Windows NT\CurrentVersion
+Create a new key under current version called MTCUVC and then create a new DWORD value inside of MTCUVC called EnableMtcUvc. Leave it with a value of 0.
+
 Navigation page:
 
 ## CMD commands
