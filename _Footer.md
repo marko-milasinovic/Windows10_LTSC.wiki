@@ -1,5 +1,8 @@
-# Considering
+# Considering to add
 https://github.com/bleachbit/bleachbit
+
+# Windows shortcut folder
+GodMode.{ED7BA470-8E54-465E-825C-99712043E01C}
 
 # Removed
 * [Handbrake](https://handbrake.fr/downloads.php) (FOSS) - video transcoder 
