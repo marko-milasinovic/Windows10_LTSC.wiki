@@ -1,6 +1,9 @@
 # Computer Configuration 
 Complete group policy [list](https://admx.help/?Category=Windows_10_2016)
-
+Windows directory location
+```
+C:\Windows\PolicyDefinitions
+```
 
 ## Administrative Templates 
 System > Internet Communication Management > [Internet Communication settings](https://admx.help/?Category=Windows_10_2016&Policy=Microsoft.Policies.InternetCommunicationManagement::CEIPEnable)
