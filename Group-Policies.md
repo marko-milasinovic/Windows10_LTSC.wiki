@@ -1,6 +1,9 @@
+# Computer Configuration 
+Complete group policy [list](https://admx.help/?Category=Windows_10_2016)
 
 
-Computer Configuration > Administrative Templates > System > Internet Communication Management > [Internet Communication settings](https://admx.help/?Category=Windows_10_2016&Policy=Microsoft.Policies.InternetCommunicationManagement::CEIPEnable)
+## Administrative Templates 
+System > Internet Communication Management > [Internet Communication settings](https://admx.help/?Category=Windows_10_2016&Policy=Microsoft.Policies.InternetCommunicationManagement::CEIPEnable)
 * Turn off Windows Customer Experience Improvement Program = ENABLED
 * Turn off Help and Support Center "Did you know?" content = ENABLED
 * Turn off Help and Support Center Microsoft Knowledge Base search = ENABLED
@@ -11,15 +14,15 @@ Computer Configuration > Administrative Templates > System > Internet Communicat
 * Turn off the Windows Messenger Customer Experience Improvement Program = ENABLED
 * Turn off handwriting personalization data sharing = ENABLED
 
-Computer Configuration > Administrative Templates > [Cloud Content](https://admx.help/?Category=Windows_10_2016&Policy=Microsoft.Policies.CloudContent::DisableSoftLanding)
+[Cloud Content](https://admx.help/?Category=Windows_10_2016&Policy=Microsoft.Policies.CloudContent::DisableSoftLanding)
 * Do not show Windows tips = ENABLED 
 * Turn off Microsoft consumer experiences = ENABLED 
 
-Computer Configuration > Administrative Templates > [Connect](https://admx.help/?Category=Windows_10_2016&Policy=Microsoft.Policies.Connect::AllowProjectionToPC)
+[Connect](https://admx.help/?Category=Windows_10_2016&Policy=Microsoft.Policies.Connect::AllowProjectionToPC)
 * Don't allow this PC to be projected to = ENABLED 
 * Require pin for pairing = ENABLED (Always)
 
-Computer Configuration > Administrative Templates > Windows Components > [Data collection and Preview Builds](https://admx.help/?Category=Windows_10_2016&Policy=Microsoft.Policies.DataCollection::AllowCommercialDataPipeline)
+Windows Components > [Data collection and Preview Builds](https://admx.help/?Category=Windows_10_2016&Policy=Microsoft.Policies.DataCollection::AllowCommercialDataPipeline)
 DISABLE:
 * Toggle user control over Insider builds
 * Allow commercial data pipeline
@@ -31,7 +34,7 @@ ENABLE:
 * Limit Enhanced diagnostic data to the minimum required by Windows Analytics
 * Do not show feedback notifications
 
-Computer Configuration > Administrative Templates > Delivery Optimization > [Data collection and Preview Builds](https://admx.help/?Category=Windows_10_2016&Policy=Microsoft.Policies.DeliveryOptimization::AbsoluteMaxCacheSize)
+Delivery Optimization > [Data collection and Preview Builds](https://admx.help/?Category=Windows_10_2016&Policy=Microsoft.Policies.DeliveryOptimization::AbsoluteMaxCacheSize)
 * Absolute Max Cache Size (in GB) = ENABLED (5)
 * Download Mode = ENABLED (99)
 * Maximum Download Bandwidth (in KB/s) = ENABLED (1)
