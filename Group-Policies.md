@@ -50,6 +50,9 @@ Delivery Optimization > [Data collection and Preview Builds](https://admx.help/?
 * Maximum Foreground Download Bandwidth (percentage) = ENABLED (1)
 * Maximum Background Download Bandwidth (percentage) = ENABLED (1)
 
+[Text input](https://admx.help/?Category=Windows_10_2016&Policy=Microsoft.Policies.TextInput::AllowLinguisticDataCollection)
+* Improve inking and typing recognition = DISABLE
+
 [Windows Calendar](https://admx.help/?Category=Windows_10_2016&Policy=Microsoft.Policies.WindowsCalendar::TurnOffWinCal_2)
 * Turn off Windows Calendar = ENABLE
 
