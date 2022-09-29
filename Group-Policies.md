@@ -50,6 +50,9 @@ Delivery Optimization > [Data collection and Preview Builds](https://admx.help/?
 * Maximum Foreground Download Bandwidth (percentage) = ENABLED (1)
 * Maximum Background Download Bandwidth (percentage) = ENABLED (1)
 
+[Windows Calendar](https://admx.help/?Category=Windows_10_2016&Policy=Microsoft.Policies.WindowsCalendar::TurnOffWinCal_2)
+* Turn off Windows Calendar = ENABLE
+
 [Windows Media Digital Rights Management](https://admx.help/?Category=Windows_10_2016&Policy=Microsoft.Policies.DigitalRights2::DisableOnline)
 * Prevent Windows Media DRM Internet Access = ENABLE
 
