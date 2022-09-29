@@ -22,7 +22,9 @@ System > Internet Communication Management > [Internet Communication settings](h
 * Don't allow this PC to be projected to = ENABLED 
 * Require pin for pairing = ENABLED (Always)
 
-Windows Components > [Data collection and Preview Builds](https://admx.help/?Category=Windows_10_2016&Policy=Microsoft.Policies.DataCollection::AllowCommercialDataPipeline)
+### Windows Components 
+
+[Data collection and Preview Builds](https://admx.help/?Category=Windows_10_2016&Policy=Microsoft.Policies.DataCollection::AllowCommercialDataPipeline)
 DISABLE:
 * Toggle user control over Insider builds
 * Allow commercial data pipeline
@@ -47,4 +49,20 @@ Delivery Optimization > [Data collection and Preview Builds](https://admx.help/?
 * Maximum Foreground Download Bandwidth (in KB/s) = ENABLED (1)
 * Maximum Foreground Download Bandwidth (percentage) = ENABLED (1)
 * Maximum Background Download Bandwidth (percentage) = ENABLED (1)
+
+[Windows Media Digital Rights Management](https://admx.help/?Category=Windows_10_2016&Policy=Microsoft.Policies.DigitalRights2::DisableOnline)
+* Prevent Windows Media DRM Internet Access = ENABLE
+
+[Windows Messenger](https://admx.help/?Category=Windows_10_2016&Policy=Microsoft.Policies.WindowsMessenger::WinMSG_NoWindowsMsg_Comp)
+* Do not allow Windows Messenger to be run = ENABLE
+* Do not automatically start Windows Messenger initially = ENABLE
+
+[Windows Mobility Center](https://admx.help/?Category=Windows_10_2016&Policy=Microsoft.Policies.MobilePCMobilityCenter::MobilityCenterEnable_2)
+* Turn off Windows Mobility Center
+
+Windows Remote Management (WinRM) > [WinRM Service](https://admx.help/?Category=Windows_10_2016&Policy=Microsoft.Policies.WindowsRemoteManagement::AllowAutoConfig)
+* Allow remote server management through WinRM = DISABLE
+
+[Windows Remote Shell](https://admx.help/?Category=Windows_10_2016&Policy=Microsoft.Policies.WindowsRemoteShell::AllowRemoteShellAccess)
+* Allow Remote Shell Access
 
