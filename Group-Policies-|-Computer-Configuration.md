@@ -1,4 +1,4 @@
-# Group Policy | Computer Configuration
+# Group Policy
 Start > Edit group Policy > Local Computer Policy
 ```
 Edit group policy
