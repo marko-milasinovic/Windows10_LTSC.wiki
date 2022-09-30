@@ -1,3 +1,7 @@
+Start > Edit group policy > Local Computer Policy > User Configuration
+```
+Edit group policy 
+```
 
 ## Control Panel
 [Control Panel](https://admx.help/?Category=Windows_10_2016&Policy=Microsoft.Policies.ControlPanel::ForceClassicControlPanel)
