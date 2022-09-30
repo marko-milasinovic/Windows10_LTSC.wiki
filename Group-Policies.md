@@ -53,6 +53,104 @@ Delivery Optimization > [Data collection and Preview Builds](https://admx.help/?
 * Maximum Foreground Download Bandwidth (percentage) = ENABLED (1)
 * Maximum Background Download Bandwidth (percentage) = ENABLED (1)
 
+[Desktop Gadgets](https://admx.help/?Category=Windows_10_2016&Policy=Microsoft.Policies.SideBar::TurnOffSidebar_2)
+* Restrict unpacking and installation of gadgets that are not digitally signed = ENABLED
+* Turn off desktop gadgets = ENABLED
+* Turn Off user-installed desktop gadgets = ENABLED
+
+[Device Registration](https://admx.help/?Category=Windows_10_2016&Policy=Microsoft.Policies.WorkplaceJoin::WJ_AutoJoin)
+* Register domain joined computers as devices = DISABLED
+
+[Digital Locker](https://admx.help/?Category=Windows_10_2016&Policy=Microsoft.Policies.DigitalLocker::Digitalx_DiableApplication_TitleText_2) - Deprecated feature
+* Do not allow Digital Locker to run
+
+[Edge UI](https://admx.help/?Category=Windows_10_2016&Policy=Microsoft.Policies.EdgeUI::DisableHelpSticker)
+* Allow edge swipe = DISABLE
+* Disable help tips = ENABLE
+
+[File Explorer](https://admx.help/?Category=Windows_10_2016&Policy=Microsoft.Policies.WindowsExplorer::ExplorerRibbonStartsMinimized)
+* Start File Explorer with ribbon minimized = ENABLED(Always open new File Explorer windows with the ribbon minimized)
+* Show sleep in the power options menu = ENABLED
+
+[File History](https://admx.help/?Category=Windows_10_2016&Policy=Microsoft.Policies.FileHistory::DisableFileHistory)
+* Turn off File History = ENABLED
+
+[Find My Device](https://admx.help/?Category=Windows_10_2016&Policy=Microsoft.Policies.FindMyDevice::FindMy_AllowFindMyDeviceConfig)
+* Turn On/Off Find My Device
+
+[Game Explorer](https://admx.help/?Category=Windows_10_2016&Policy=Microsoft.Policies.GameExplorer::ListRecentlyPlayed_2)
+Turn off tracking of last play time of games in the Games folder = ENABLED
+
+[Location and Sensors](https://admx.help/?Category=Windows_10_2016&Policy=Microsoft.Policies.Sensors::DisableLocation_2)
+* Turn off location = ENABLE
+* Turn off location scripting = ENABLE
+
+Location and Sensors > [Windows Location Provider](https://admx.help/?Category=Windows_10_2016&Policy=Microsoft.Policies.Sensors.WindowsLocationProvider::DisableWindowsLocationProvider_1)
+* Turn off Windows Location Provider = ENABLE
+
+[Maintenance Scheduler](https://admx.help/?Category=Windows_10_2016&Policy=Microsoft.Policies.MaintenanceScheduler::WakeUpPolicy)
+* Automatic Maintenance WakeUp Policy = DISABLE
+
+[Maps](https://admx.help/?Category=Windows_10_2016&Policy=Microsoft.Policies.WinMaps::TurnOffAutoUpdate)
+* Turn off Automatic Download and Update of Map Data
+* Turn off unsolicited network traffic on the Offline Maps settings page
+
+[MDM](https://admx.help/?Category=Windows_10_2016&Policy=Microsoft.Policies.MDM::MDM_MDM_DisplayName)
+* Disable MDM Enrollment = ENABLE
+* Enable automatic MDM enrollment using default Azure AD credentials = DISABLE
+
+[Messaging](https://admx.help/?Category=Windows_10_2016&Policy=Microsoft.Policies.Messaging::AllowMessageSync)
+* Allow Message Service Cloud Sync
+
+[Microsoft account](https://admx.help/?Category=Windows_10_2016&Policy=Microsoft.Policies.MicrosoftAccount::MicrosoftAccount_DisableUserAuth)
+* Block all consumer Microsoft account user authentication = ENABLED
+
+[Microsoft User Experience Virtualization]() //TODO
+
+[NetMeeting](https://admx.help/?Category=Windows_10_2016&Policy=Microsoft.Policies.NetMeeting::DisableRDS)
+* Disable remote Desktop Sharing = ENABLED
+
+[OneDrive](https://admx.help/?Category=Windows_10_2016&Policy=Microsoft.Policies.OneDrive::PreventOneDriveFileSyncOnMeteredNetwork)
+* Prevent OneDrive files from syncing over metered connections = ENABLED
+* Prevent OneDrive from generating network traffic until the user signs in to OneDrive = ENABLED
+* Prevent the usage of OneDrive for file storage = ENABLED
+* Save documents to OneDrive by default = DISABLED
+
+[Online Assistance](https://admx.help/?Category=Windows_10_2016&Policy=Microsoft.Policies.HelpAndSupport::ActiveHelp)
+* Turn off Active Help = ENABLED
+
+[Remote Desktop Services]() - //TODO
+
+[Search](https://admx.help/?Category=Windows_10_2016&Policy=FullArmor.Policies.3B9EA2B5_A1D1_4CD5_9EDE_75B22990BC21::AllowCloudSearch) - Can add intranet locations //TODO
+* Allow Cloud Search = DISABLE
+* Allow Cortana above lock screen = DISABLE
+* Allow Cortana = DISABLE
+* Allow Cortana Page in OOBE on an AAD account = DISABLE
+* Allow search and Cortana to use location = DISABLE
+* Don't search the web or display web results in Search = ENABLE
+* Don't search the web or display web results in Search over metered connections = ENABLE
+* Do not allow web search = ENABLE
+* Enable indexing of online delegate mailboxes = DISABLE
+* Enable indexing uncached Exchange folders = DISABLE
+* Prevent indexing e-mail attachments = ENABLE
+* Prevent indexing files in offline files cache = ENABLE
+* Prevent indexing Microsoft Office Outlook = ENABLE
+* Prevent indexing when running on battery power to conserve energy = ENABLE
+* Set the SafeSearch setting for Search = DISABLE
+* Set what information is shared in Search = ENABLE(Anonymous info)
+* Stop indexing in the event of limited hard drive space = ENABLE(5000)
+
+
+
+
+
+
+
+
+
+
+
+
 [Text input](https://admx.help/?Category=Windows_10_2016&Policy=Microsoft.Policies.TextInput::AllowLinguisticDataCollection)
 * Improve inking and typing recognition = DISABLE
 
