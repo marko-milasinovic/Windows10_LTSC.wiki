@@ -1,3 +1,4 @@
+# Group Policy
 Start > Edit group policy > Local Computer Policy > User Configuration
 ```
 Edit group policy 
