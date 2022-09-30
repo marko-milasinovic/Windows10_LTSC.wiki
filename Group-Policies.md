@@ -1,12 +1,51 @@
-# Computer Configuration 
+# Group policy
+Start > Edit group Policy > Local Computer Policy
+```
+Edit group Policy
+```
+
+## Administrative Templates 
+Local Computer Policy > Computer Configuration > **Administrative Templates**
+
 Complete group policy [list](https://admx.help/?Category=Windows_10_2016)
 Windows directory location
 ```
 C:\Windows\PolicyDefinitions
 ```
 
-## Administrative Templates 
-System > Internet Communication Management > [Internet Communication settings](https://admx.help/?Category=Windows_10_2016&Policy=Microsoft.Policies.InternetCommunicationManagement::CEIPEnable)
+### Control Panel
+* [Allow online tips](https://admx.help/?Category=Windows_10_2016&Policy=Microsoft.Policies.ControlPanel::AllowOnlineTips) = DISABLE
+
+(Personalization)[https://admx.help/?Category=Windows_10_2016&Policy=Microsoft.Policies.ControlPanelDisplay::CPL_Personalization_NoLockScreenCamera]
+* Prevent enabling lock screen camera = ENABLE
+
+[Regional and Language Options](https://admx.help/?Category=Windows_10_2016&Policy=Microsoft.Policies.Globalization::AllowInputPersonalization)
+* Allow users to enable online speech recognition services = DISABLE
+
+Regional and Language Options> [Handwriting personalization](https://admx.help/?Category=Windows_10_2016&Policy=Microsoft.Policies.Globalization::ImplicitDataCollectionOff_2)
+* Turn off automatic learning = ENABLE
+
+### Network
+TODO
+
+[Offline Files](https://admx.help/?Category=Windows_10_2016&Policy=Microsoft.Policies.OfflineFiles::Pol_Enabled)
+* Allow or Disallow use of the Offline Files feature = DISABLE
+
+TODO
+
+### Start Menu and Taskbar
+* Do not keep history of recently opened documents = ENABLE
+* Remove ["Recently added"](https://admx.help/?Category=Windows_10_2016&Policy=Microsoft.Policies.StartMenu::HideRecentlyAddedApps) list from Start Menu = ENABLE
+* Remove frequent programs list from Start Menu
+
+### System
+[Device Health Attestation Service](https://admx.help/?Category=Windows_10_2016&Policy=Microsoft.Policies.TrustedPlatformModule::OptIntoDSHA_Name)
+* Enable Device Health Attestation Monitoring and Reporting = DISABLED
+
+[Device Installation](https://admx.help/?Category=Windows_10_2016&Policy=Microsoft.Policies.DeviceSoftwareSetup::DeviceInstall_RequestAdditionalSoftwareSendToWER)
+* Prevent Windows from sending an error report when a device driver requests additional software during installation = ENABLED
+
+Internet Communication Management > [Internet Communication settings](https://admx.help/?Category=Windows_10_2016&Policy=Microsoft.Policies.InternetCommunicationManagement::CEIPEnable)
 * Turn off Windows Customer Experience Improvement Program = ENABLED
 * Turn off Help and Support Center "Did you know?" content = ENABLED
 * Turn off Help and Support Center Microsoft Knowledge Base search = ENABLED
@@ -17,15 +56,53 @@ System > Internet Communication Management > [Internet Communication settings](h
 * Turn off the Windows Messenger Customer Experience Improvement Program = ENABLED
 * Turn off handwriting personalization data sharing = ENABLED
 
-[Cloud Content](https://admx.help/?Category=Windows_10_2016&Policy=Microsoft.Policies.CloudContent::DisableSoftLanding)
-* Do not show Windows tips = ENABLED 
-* Turn off Microsoft consumer experiences = ENABLED 
+//NET Logon and onwards / below //TODO
 
-[Connect](https://admx.help/?Category=Windows_10_2016&Policy=Microsoft.Policies.Connect::AllowProjectionToPC)
-* Don't allow this PC to be projected to = ENABLED 
-* Require pin for pairing = ENABLED (Always)
+
+
+
+
+
 
 ### Windows Components 
+Full path: **Computer Configuration** > **Administrative Templates** > **Windows Components**
+<p>
+
+[App Package Deployment](https://admx.help/?Category=Windows_10_2016&Policy=Microsoft.Policies.Appx::AllowSharedLocalAppData)
+* Allow a Windows app to share application data between users = DISABLE
+* Allows development of Windows Store apps and installing them from an integrated development environment (IDE) = DISABLE
+
+[App Privacy](https://admx.help/?Category=Windows_10_2016&Policy=Microsoft.Policies.AppPrivacy::LetAppsAccessAccountInfo)
+* Let Windows apps access account information = DISABLE
+* Let Windows apps access an eye tracker device = DISABLE
+* Let Windows apps access call history = DISABLE
+* Let Windows apps access contacts = DISABLE
+* Let Windows apps access diagnostic information about other apps = DISABLE
+* Let Windows apps access email = DISABLE
+* Let Windows apps access location = DISABLE
+* Let Windows apps access messaging = DISABLE
+* Let Windows apps access motion = DISABLE
+* Let Windows apps access the calendar = DISABLE
+* Let Windows apps access trusted devices = DISABLE
+* Let Windows apps access user movements while running in the background = DISABLE
+* Let Windows apps activate with voice = DISABLE
+* Let Windows apps activate with voice while the system is locked = DISABLE
+* Let Windows apps control radios = DISABLE
+* Let Windows apps make phone calls = DISABLE
+
+[Application Compatibility](https://admx.help/?Category=Windows_10_2016&Policy=Microsoft.Policies.ApplicationCompatibility::AppCompatTurnOffUserActionRecord)
+* Turn off Steps Recorder = ENABLE
+* Turn off Inventory Collector = ENABLE
+* Turn off Application Telemetry = ENABLE
+* Turn off Application Compatibility Engine (maybe?) //Verify //TODO
+
+[Cloud Content](https://admx.help/?Category=Windows_10_2016&Policy=Microsoft.Policies.CloudContent::DisableSoftLanding)
+* Turn off Microsoft consumer experiences = ENABLE
+* Do not show Windows tips = ENABLE
+
+[Connect](https://admx.help/?Category=Windows_10_2016&Policy=Microsoft.Policies.Connect::AllowProjectionToPC)
+* Don't allow this PC to be projected to = ENABLE
+* Require pin for pairing = ENABLE
 
 [Data collection and Preview Builds](https://admx.help/?Category=Windows_10_2016&Policy=Microsoft.Policies.DataCollection::AllowCommercialDataPipeline)
 DISABLE:
@@ -140,16 +217,15 @@ Location and Sensors > [Windows Location Provider](https://admx.help/?Category=W
 * Set what information is shared in Search = ENABLE(Anonymous info)
 * Stop indexing in the event of limited hard drive space = ENABLE(5000)
 
+[Speech](https://admx.help/?Category=Windows_10_2016&Policy=Microsoft.Policies.Speech::AllowSpeechModelUpdate)
+* Allow Automatic Update of Speech Data = DISABLE
 
+[Store](https://admx.help/?Category=Windows_10_2016&Policy=Microsoft.Policies.WindowsStore::DisableAutoInstall)
+* Turn off Automatic Download and Install of updates = ENABLE
+* Turn off the offer to update to the latest version of Windows = ENABLE
 
-
-
-
-
-
-
-
-
+[Sync your settings](https://admx.help/?Category=Windows_10_2016&Policy=Microsoft.Policies.SettingSync::DisableSettingSync)
+* Do not sync = ENABLE
 
 [Text input](https://admx.help/?Category=Windows_10_2016&Policy=Microsoft.Policies.TextInput::AllowLinguisticDataCollection)
 * Improve inking and typing recognition = DISABLE
