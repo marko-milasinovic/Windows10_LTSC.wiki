@@ -1,7 +1,7 @@
-# Group policy
+# Group Policy | Computer Configuration
 Start > Edit group Policy > Local Computer Policy
 ```
-Edit group Policy
+Edit group policy
 ```
 
 ## Administrative Templates 
