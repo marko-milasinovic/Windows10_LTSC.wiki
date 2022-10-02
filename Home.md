@@ -7,7 +7,7 @@ Create a new key under current version called MTCUVC and then create a new DWORD
 Start menu shortcuts
 C:\Users\$User%\
 ```
-AppData\Roaming\Microsoft\Windows\Start Menu\Programs
+\AppData\Roaming\Microsoft\Windows\Start Menu\Programs
 ```
 
 Navigation page:
