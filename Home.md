@@ -4,6 +4,12 @@ To restore the old volume mixer:
 Start > RegEdit > HKLM\SOFTWARE\Microsoft\Windows NT\CurrentVersion
 Create a new key under current version called MTCUVC and then create a new DWORD value inside of MTCUVC called EnableMtcUvc. Leave it with a value of 0.
 
+Start menu shortcuts
+C:\Users\$User%\
+```
+AppData\Roaming\Microsoft\Windows\Start Menu\Programs
+```
+
 Navigation page:
 
 ## CMD commands
